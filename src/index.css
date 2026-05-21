@@ -1,0 +1,540 @@
+/* Подключение шрифта Roboto */
+@font-face {
+  font-family: 'Roboto';
+  src: url('./fonts/Roboto-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('./fonts/Roboto-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('./fonts/Roboto-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: #FFFFFF;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Плавные анимации */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(30px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.animate__animated {
+  animation-duration: 0.6s;
+  animation-fill-mode: both;
+}
+
+.animate__fadeIn {
+  animation-name: fadeIn;
+}
+
+.animate__fadeInUp {
+  animation-name: fadeInUp;
+}
+
+/* ========== КАРУСЕЛЬ ========== */
+.custom-carousel {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(52, 58, 64, 0.15);
+  margin-bottom: 2rem;
+  background: #CED4DA;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 450px;
+}
+
+.carousel-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+  z-index: 0;
+}
+
+.carousel-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Подпись */
+.custom-carousel .carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  background: linear-gradient(0deg, rgba(52, 58, 64, 0.85) 0%, rgba(52, 58, 64, 0.1) 80%, transparent 100%);
+  padding: 50px 30px 25px;
+  text-align: left;
+}
+
+.custom-carousel .carousel-caption h5 {
+  color: #FFFFFF;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.custom-carousel .carousel-caption p {
+  color: #CED4DA;
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+/* Индикаторы */
+.carousel-indicators {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+
+.indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.indicator.active {
+  background: #28A745;
+  border-color: #28A745;
+  transform: scale(1.2);
+}
+
+.indicator:hover {
+  background: #28A745;
+}
+
+/* Кнопки влево/вправо */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(52, 58, 64, 0.5);
+  color: #FFFFFF;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease, background 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: #28A745;
+}
+
+.custom-carousel:hover .carousel-btn {
+  opacity: 1;
+}
+
+.carousel-btn.prev {
+  left: 15px;
+}
+
+.carousel-btn.next {
+  right: 15px;
+}
+
+/* ========== КАРТОЧКИ ========== */
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(52, 58, 64, 0.08);
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(52, 58, 64, 0.15);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.card-img-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+/* ========== НАВИГАЦИЯ ========== */
+.navbar {
+  background-color: #343A40 !important;
+  box-shadow: 0 2px 8px rgba(52, 58, 64, 0.3);
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+  color: #FFFFFF !important;
+}
+
+.nav-link {
+  color: #CED4DA !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #28A745 !important;
+}
+
+.navbar-toggler {
+  border-color: #CED4DA;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(206, 212, 218, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ========== КНОПКИ ========== */
+.btn {
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 58, 64, 0.2);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: #28A745;
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #218838;
+}
+
+.btn-outline-secondary {
+  border: 1px solid #CED4DA;
+  color: #CED4DA;
+  background: transparent;
+}
+
+.btn-outline-secondary:hover {
+  background: #28A745;
+  border-color: #28A745;
+  color: #FFFFFF;
+}
+
+/* ========== ФОРМЫ ========== */
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1.5px solid #CED4DA;
+  padding: 0.6rem 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #FFFFFF;
+  color: #343A40;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #28A745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #343A40;
+  margin-bottom: 0.3rem;
+}
+
+/* ========== СПИСОК ЗАЯВОК ========== */
+.list-group-item {
+  border-radius: 10px !important;
+  margin-bottom: 8px;
+  border: 1px solid #CED4DA;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: #FFFFFF;
+}
+
+.list-group-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(52, 58, 64, 0.1);
+  border-color: #28A745;
+}
+
+/* ========== БЕЙДЖИ ========== */
+.badge {
+  border-radius: 6px;
+  padding: 0.4em 0.8em;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.bg-success {
+  background-color: #28A745 !important;
+}
+
+.bg-warning {
+  background-color: #ffc107 !important;
+}
+
+.bg-secondary {
+  background-color: #343A40 !important;
+  color: #CED4DA !important;
+}
+
+/* ========== ЗАГОЛОВКИ ========== */
+h1, h2, h3, h4, h5 {
+  color: #343A40;
+  font-weight: 700;
+}
+
+/* ========== АЛЕРТЫ ========== */
+.alert {
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/* ========== ССЫЛКИ ========== */
+a {
+  color: #28A745;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #218838;
+}
+
+/* ========== ПРОФИЛЬ ========== */
+.profile-field {
+  background: #f8f9fa;
+  border: 1px solid #CED4DA;
+  border-radius: 10px;
+  padding: 15px;
+  height: 100%;
+}
+
+.profile-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+}
+
+.profile-field p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #343A40;
+  word-break: break-word;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: #343A40 !important;
+  color: #CED4DA !important;
+}
+
+/* ========== АДАПТИВНОСТЬ: 390x844 ========== */
+@media (max-width: 430px) {
+  .carousel-container {
+    height: 220px;
+  }
+  
+  .custom-carousel .carousel-caption {
+    padding: 30px 15px 15px;
+  }
+  
+  .custom-carousel .carousel-caption h5 {
+    font-size: 1rem;
+  }
+  
+  .custom-carousel .carousel-caption p {
+    font-size: 0.75rem;
+  }
+  
+  .carousel-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+
+  .navbar {
+    padding: 0.5rem 0.8rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  h1 { font-size: 1.4rem; }
+  h2 { font-size: 1.2rem; }
+  h3 { font-size: 1.1rem; }
+
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .card-img-top {
+    height: 160px !important;
+  }
+  
+  .card-title {
+    font-size: 1.1rem;
+  }
+  
+  .card-text {
+    font-size: 0.85rem !important;
+  }
+
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .form-control, .form-select {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+  }
+  
+  .form-label {
+    font-size: 0.85rem;
+  }
+
+  .profile-field {
+    padding: 12px;
+  }
+  
+  .profile-field p {
+    font-size: 1rem;
+  }
+
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .list-group-item {
+    padding: 0.8rem;
+  }
+
+  footer {
+    padding: 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .alert {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .badge {
+    font-size: 0.75rem;
+  }
+
+  .my-5 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .carousel-container {
+    height: 180px;
+  }
+  
+  .navbar-brand {
+    font-size: 1rem;
+  }
+  
+  h1 { font-size: 1.2rem; }
+  h2 { font-size: 1.1rem; }
+  
+  .card-img-top {
+    height: 140px !important;
+  }
+}
