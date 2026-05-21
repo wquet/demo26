@@ -61,7 +61,7 @@ body {
   animation-name: fadeInUp;
 }
 
-/* ========== КАРУСЕЛЬ ========== */
+/*  СЛАЙДЕР */
 .custom-carousel {
   position: relative;
   width: 100%;
@@ -75,7 +75,7 @@ body {
 .carousel-container {
   position: relative;
   width: 100%;
-  height: 450px;
+  height: 500px;
 }
 
 .carousel-slide {
@@ -197,7 +197,7 @@ body {
   right: 15px;
 }
 
-/* ========== КАРТОЧКИ ========== */
+/* КАРТОЧКИ */
 .card {
   border: none;
   border-radius: 12px;
@@ -226,7 +226,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-/* ========== НАВИГАЦИЯ ========== */
+/* НАВИГАЦИЯ */
 .navbar {
   background-color: #343A40 !important;
   box-shadow: 0 2px 8px rgba(52, 58, 64, 0.3);
@@ -258,7 +258,7 @@ body {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(206, 212, 218, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-/* ========== КНОПКИ ========== */
+/* КНОПКИ */
 .btn {
   border-radius: 8px;
   padding: 0.6rem 1.5rem;
@@ -297,7 +297,7 @@ body {
   color: #FFFFFF;
 }
 
-/* ========== ФОРМЫ ========== */
+/* ФОРМЫ */
 .form-control, .form-select {
   border-radius: 8px;
   border: 1.5px solid #CED4DA;
@@ -318,7 +318,7 @@ body {
   margin-bottom: 0.3rem;
 }
 
-/* ========== СПИСОК ЗАЯВОК ========== */
+/* СПИСОК ЗАЯВОК */
 .list-group-item {
   border-radius: 10px !important;
   margin-bottom: 8px;
@@ -333,7 +333,7 @@ body {
   border-color: #28A745;
 }
 
-/* ========== БЕЙДЖИ ========== */
+/* БЕЙДЖИ */
 .badge {
   border-radius: 6px;
   padding: 0.4em 0.8em;
@@ -354,13 +354,13 @@ body {
   color: #CED4DA !important;
 }
 
-/* ========== ЗАГОЛОВКИ ========== */
+/* ЗАГОЛОВКИ */
 h1, h2, h3, h4, h5 {
   color: #343A40;
   font-weight: 700;
 }
 
-/* ========== АЛЕРТЫ ========== */
+/* АЛЕРТЫ */
 .alert {
   border-radius: 10px;
   border: none;
@@ -377,7 +377,7 @@ h1, h2, h3, h4, h5 {
   color: #155724;
 }
 
-/* ========== ССЫЛКИ ========== */
+/* ССЫЛКИ */
 a {
   color: #28A745;
   transition: color 0.2s;
@@ -388,7 +388,7 @@ a:hover {
   color: #218838;
 }
 
-/* ========== ПРОФИЛЬ ========== */
+/* ПРОФИЛЬ */
 .profile-field {
   background: #f8f9fa;
   border: 1px solid #CED4DA;
@@ -413,13 +413,13 @@ a:hover {
   word-break: break-word;
 }
 
-/* ========== FOOTER ========== */
+/* FOOTER */
 footer {
   background-color: #343A40 !important;
   color: #CED4DA !important;
 }
 
-/* ========== АДАПТИВНОСТЬ: 390x844 ========== */
+/* АДАПТИВНОСТЬ: 390x844 */
 @media (max-width: 430px) {
   .carousel-container {
     height: 220px;
